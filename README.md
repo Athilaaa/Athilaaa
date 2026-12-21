@@ -1,6 +1,9 @@
-<h1>Hey Guyss, I'm Athila ✦</h1>
+<div align="center">
 
-I do ML, Dl & llms @ bu. It's fine, I'm fine- I think!
+# Hey Guyss, I'm Athila ✦
 
-[![typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2800&pause=900&color=A78BFA&width=520&lines=professionally+overfitting;sudo+make+me+employable;currently+fine-tuning+my+existence;low+latency%2C+high+delusion;it+works+on+my+machine;the+loss+was+going+down+i+i+swear;git+commit+-m+%22final_final_v2%22;stackoverflow+is+my+co-pilot;i%27ll+write+tests+tomorrow;%E2%9C%A6+anyway+hi)](https://github.com/Athilaaa)
+### I do ML, DL & LLMs @ BU. It's fine, I'm fine — I think!
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3500&pause=1500&color=A78BFA&center=true&vCenter=true&width=850&height=60&lines=professionally+overfitting;sudo+make+me+employable;currently+fine-tuning+my+existence;low+latency%2C+high+delusion;it+works+on+my+machine;the+loss+was+going+down+i+i+swear;git+commit+-m+%22final_final_v2%22;stackoverflow+is+my+co-pilot;i%27ll+write+tests+tomorrow;%E2%9C%A6+anyway+hi" alt="Typing SVG" />
+
+</div>
