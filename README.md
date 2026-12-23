@@ -10,7 +10,6 @@
 
 <br/>
 
-MS Data Science student at Boston University. I build machine learning projects and make them look good.
 
 **[Portfolio](https://athilaaa.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/athilakoli)** · **[Email](mailto:athilakoli@gmail.com)**
 
