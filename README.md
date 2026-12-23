@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey Guyss, I'm Athila ✦
+# Hey, I'm Athila ✦
 
 ### I do ML, DL & LLMs @ BU. It's fine, I'm fine — I think!
 
