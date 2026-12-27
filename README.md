@@ -9,6 +9,8 @@
 
 [portfolio](https://athilaaa.github.io/) ✦ [linkedin](https://www.linkedin.com/in/athilakoli) ✦ [email](mailto:athilakoli@gmail.com)
 
-cherry-picked results ↓
+### cherry-picked results
+
+<img src="./arrow.svg" width="40" alt="Arrow pointing down to my pinned projects" />
 
 </div>
