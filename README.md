@@ -9,6 +9,5 @@
 
 [portfolio](https://athilaaa.github.io/) ✦ [linkedin](https://www.linkedin.com/in/athilakoli) ✦ [email](mailto:athilakoli@gmail.com)
 
-### cherry-picked results <img src="./arrow.svg" width="20" align="center" alt="arrow pointing down" />
-
+### <img src="./arrow.svg" width="20" align="center" alt="" /> cherry-picked results <img src="./arrow.svg" width="20" align="center" alt="" />
 </div>
